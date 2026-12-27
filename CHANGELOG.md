@@ -8,6 +8,8 @@ How to write them: put changes under **Unreleased** as you go, grouped as Added,
 
 ## [Unreleased]
 
+## [0.4.8-beta.1] - 2026-12-27
+
 ### Added
 - **DJI Osmo Pocket 4P.** Plug it in and Wharf shows it by name and files its clips under it. The Osmo Pocket 4 is in the camera list too.
 - **D-Log on DJI clips.** Wharf reads the colour mode from the clip and shows it with the format, the way it does S-Log3 on Sony.
