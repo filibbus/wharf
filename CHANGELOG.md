@@ -8,6 +8,13 @@ How to write them: put changes under **Unreleased** as you go, grouped as Added,
 
 ## [Unreleased]
 
+### Added
+- **DJI Osmo Pocket 4P.** Plug it in and Wharf shows it by name and files its clips under it. The Osmo Pocket 4 is in the camera list too.
+- **D-Log on DJI clips.** Wharf reads the colour mode from the clip and shows it with the format, the way it does S-Log3 on Sony.
+
+### Fixed
+- DJI's small preview files (.LRF) and Sony's proxies were counted as clips, so a card with 4 clips said 8 and showed twice the runtime. They're still backed up, but only your clips are counted.
+
 ## [0.4.7-beta.1] - 2026-12-23
 
 ### Added
