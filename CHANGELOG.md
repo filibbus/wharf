@@ -8,11 +8,13 @@ How to write them: put changes under **Unreleased** as you go, grouped as Added,
 
 ## [Unreleased]
 
+## [0.4.9-beta.1] - 2026-12-28
+
 ### Improved
 - **See Lightroom's progress, and stop it.** Sending photos to Lightroom Classic now counts them as they go in ("120 of 293"), in Wharf and in Lightroom's own progress bar. Stop in either place and it ends there, with the photos added so far filed as usual. Quit and reopen Lightroom once after updating.
 
 ### Fixed
-- Sending a big shoot to Lightroom looked stuck in a loop. Wharf kept spinning, said Lightroom wasn't open when it was, and started again each time you reopened Lightroom, with no way to stop it.
+- Sending a big shoot to Lightroom looked stuck in a loop. Wharf kept spinning, said Lightroom wasn't open when it was, and carried on each time you reopened Lightroom, with no way to stop it.
 
 ## [0.4.8-beta.1] - 2026-12-27
 
